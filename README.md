@@ -186,6 +186,7 @@ Hosted providers with official docs. Most need an account and an API key. looot 
 - [Exa](https://docs.exa.ai) - Search API built for AI agents, with content retrieval.
 - [Firecrawl](https://docs.firecrawl.dev) - Hosted scrape, crawl and search API that returns Markdown or JSON.
 - [Hunter](https://hunter.io/api-documentation) - Domain search, email finder and email verifier APIs.
+- [Lead Scorer MCP](https://lead-scorer.com/docs/mcp) - Hosted OAuth API for researching companies, scoring prospects and tracking deals in a Lead Scorer workspace, with free CRM access and credit-based enrichment.
 - [looot](https://docs.looot.ai) - One token and one prepaid balance for 2,500+ endpoints from 90+ providers, price shown before each run, failed calls free.
 - [People Data Labs](https://docs.peopledatalabs.com) - Person and company enrichment and search APIs.
 - [Serper](https://serper.dev) - Google SERP API with JSON results.
