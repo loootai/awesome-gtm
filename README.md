@@ -65,6 +65,7 @@ Code you can run yourself. Closed SaaS is out of scope here; see Data APIs for h
 
 - [check-if-email-exists](https://github.com/reacherhq/check-if-email-exists) - Checks whether an address exists without sending mail. Rust, with an HTTP backend.
 - [discolike-cli](https://github.com/LeadGrowGTM/discolike-cli) - CLI for the DiscoLike company discovery API, with lookalike search, market sizing and enrichment. Needs a DiscoLike key.
+- [firmable-api-gtm-starter-kit](https://github.com/Firmable/firmable-api-gtm-starter-kit) - 32 runnable Python and TypeScript recipes for the Firmable API covering company and people enrichment, decisions, tech intelligence and AI adoption. Needs a Firmable API key.
 - [google-maps-scraper](https://github.com/omkarcloud/google-maps-scraper) - Google Maps scraper that pulls 50+ data points including emails, phones and social profiles.
 - [google-maps-scraper-kit](https://github.com/Mahanaicoach/google-maps-scraper-kit) - Google Maps lead scraper driven by Claude Code, exports CSV with phones, emails and websites.
 - [headwater](https://github.com/HouseofLoops/headwater) - Self-hosted API for Google Maps, News, Trends and Autocomplete with normalised JSON.
