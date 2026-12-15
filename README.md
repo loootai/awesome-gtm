@@ -189,6 +189,7 @@ Hosted providers with official docs. Most need an account and an API key. looot 
 - [looot](https://docs.looot.ai) - One token and one prepaid balance for 2,500+ endpoints from 90+ providers, price shown before each run, failed calls free.
 - [People Data Labs](https://docs.peopledatalabs.com) - Person and company enrichment and search APIs.
 - [Serper](https://serper.dev) - Google SERP API with JSON results.
+- [StoreMundi](https://storemundi.eu/api-docs/) - European ecommerce data API for webshop discovery, company enrichment, lookalikes and technology change signals; requires a paid account.
 - [Tavily](https://docs.tavily.com) - Search and extract API for agents.
 
 ## Contributing
