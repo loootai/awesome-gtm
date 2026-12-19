@@ -125,6 +125,7 @@ Give an MCP client prospecting, SEO or web data.
 - [looot-mcp](https://github.com/loootai/looot-mcp) - Install steps and registry entry for the looot remote MCP server (one token, 2,500+ data endpoints).
 - [open-seo-mcp-skills](https://github.com/Ryze-AI-Adgent/open-seo-mcp-skills) - SEO MCP server plus open SEO and GEO skills for Claude: keyword research, rank tracking and audits.
 - [semrush-ai-tool](https://github.com/springvoiceswell/semrush-ai-tool) - MCP server and CLI for Semrush keyword, domain and backlink data. Needs a Semrush account.
+- [traxy-plugin](https://github.com/traxy-ai/traxy-plugin) - Plugin and skills for the official traxy remote MCP server (OAuth): find B2B leads that match your ICP and draft LinkedIn and email outbound, with approval before every message. Requires a traxy account.
 
 ## Agent skills and Claude Code plugins
 
