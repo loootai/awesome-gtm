@@ -111,6 +111,7 @@ Agents that plan searches, read sources and write cited reports. Useful for acco
 - [hyperresearch](https://github.com/jordan-gibbs/hyperresearch) - Turns Claude Code or Codex into a deep research agent that collects and synthesizes web sources.
 - [last30days-skill](https://github.com/mvanhorn/last30days-skill) - Agent skill that researches a topic across Reddit, X, YouTube, Hacker News and the web, then writes a summary.
 - [local-deep-research](https://github.com/LearningCircuit/local-deep-research) - Deep research that runs on local or cloud LLMs and 10+ search engines.
+- [ReMynd](https://github.com/move37-com/remynd-mcp) - macOS desktop app that gives your computer local photographic memory for you and your AI agents, including searchable context from focused windows and calls via local audio transcription, stored on your computer by default. Useful for sales and go-to-market workflows.
 
 ## MCP servers for GTM data
 
