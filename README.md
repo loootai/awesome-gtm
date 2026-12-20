@@ -118,6 +118,7 @@ Give an MCP client prospecting, SEO or web data.
 
 - [dataseo-mcp](https://github.com/egebese/dataseo-mcp) - SEO research MCP server for backlinks, keywords and traffic.
 - [firecrawl-mcp-server](https://github.com/firecrawl/firecrawl-mcp-server) - Official Firecrawl MCP server for scraping and search.
+- [fundedthisweek-open-data](https://github.com/DPWonder/fundedthisweek-open-data) - Python MCP server and daily U.S. SEC EDGAR Form D operating startup funding feed with verified domains and open ATS roles (free JSON/CSV previews and email-unlocked weekly CSV; paid alerts from $49/mo).
 - [leadmagic-mcp](https://github.com/LeadMagic/leadmagic-mcp) - Local TypeScript MCP server for the LeadMagic API: email finder, validation and company enrichment.
 - [linkedapi-mcp](https://github.com/Linked-API/linkedapi-mcp) - MCP server that lets an assistant read data from and act on a LinkedIn account.
 - [linkedin-mcp-server](https://github.com/stickerdaniel/linkedin-mcp-server) - MCP server for LinkedIn profiles, companies and jobs.
