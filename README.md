@@ -182,6 +182,7 @@ Other curated lists worth reading.
 Hosted providers with official docs. Most need an account and an API key. looot is one entry here among several; the others are direct providers you can call without it.
 
 - [Apollo API](https://docs.apollo.io) - People and company search and enrichment from the Apollo database.
+- [B2B Influencers](https://b2binfluencer.marketing/for-agents/) - Search B2B creators and publications by topic and check past sponsor mentions through a free API or MCP server.
 - [DataForSEO](https://docs.dataforseo.com/v3/) - SERP, keyword, backlink and on-page APIs, pay as you go.
 - [Exa](https://docs.exa.ai) - Search API built for AI agents, with content retrieval.
 - [Firecrawl](https://docs.firecrawl.dev) - Hosted scrape, crawl and search API that returns Markdown or JSON.
