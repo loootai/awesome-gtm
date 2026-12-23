@@ -116,6 +116,7 @@ Agents that plan searches, read sources and write cited reports. Useful for acco
 
 Give an MCP client prospecting, SEO or web data.
 
+- [autotouch-mcp](https://github.com/Autotouch-AI/autotouch-mcp) - Official Connected Apps MCP server for [Autotouch AI](https://www.autotouch.ai) to run B2B Research Tables, 5-provider email/mobile waterfall enrichment, multichannel email and LinkedIn sequences, and 2-way Attio/HubSpot CRM sync.
 - [dataseo-mcp](https://github.com/egebese/dataseo-mcp) - SEO research MCP server for backlinks, keywords and traffic.
 - [firecrawl-mcp-server](https://github.com/firecrawl/firecrawl-mcp-server) - Official Firecrawl MCP server for scraping and search.
 - [leadmagic-mcp](https://github.com/LeadMagic/leadmagic-mcp) - Local TypeScript MCP server for the LeadMagic API: email finder, validation and company enrichment.
