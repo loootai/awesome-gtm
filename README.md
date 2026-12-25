@@ -144,6 +144,7 @@ Skills and plugins that teach an agent a GTM workflow.
 - [marketingskills](https://github.com/coreyhaines31/marketingskills) - Marketing skills for Claude Code and agents: CRO, copywriting, SEO, analytics.
 - [oneshot-gtm](https://github.com/oneshot-agent/oneshot-gtm) - GTM agent for technical founders with a terminal CLI and a local web dashboard.
 - [seo-skills](https://github.com/seranking/seo-skills) - Claude skills for the SE Ranking MCP server: content briefs, audits, AI search share of voice.
+- [warmgraph](https://github.com/psinglap/warmgraph) - Claude routines, skills and a Notion board that find people describing a problem on eight platforms, draft replies for a person to approve and post a daily Slack digest. MIT.
 
 ## n8n, LangChain and workflow integrations
 
