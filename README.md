@@ -116,6 +116,7 @@ Agents that plan searches, read sources and write cited reports. Useful for acco
 
 Give an MCP client prospecting, SEO or web data.
 
+- [appify-gtm](https://github.com/omeir831/appify-gtm) - Remote MCP server (Apify-hosted, OAuth) and curl, Python, Node.js and n8n examples for five pay-per-event Apify Actors: Shopify/WooCommerce store leads, B2B contact and tech-stack enrichment, ATS hiring-intent jobs, and PDF/website to Markdown. Needs an Apify account.
 - [dataseo-mcp](https://github.com/egebese/dataseo-mcp) - SEO research MCP server for backlinks, keywords and traffic.
 - [firecrawl-mcp-server](https://github.com/firecrawl/firecrawl-mcp-server) - Official Firecrawl MCP server for scraping and search.
 - [leadmagic-mcp](https://github.com/LeadMagic/leadmagic-mcp) - Local TypeScript MCP server for the LeadMagic API: email finder, validation and company enrichment.
