@@ -49,6 +49,7 @@ Self-hostable tables, lead finders and enrichment engines. Check each license be
 Sending, replying and tracking, once you have the list.
 
 - [b2b-sdr-agent-template](https://github.com/iPythoning/b2b-sdr-agent-template) - AI SDR template for B2B export with a 10-stage pipeline and multi-channel messaging.
+- [customermates](https://github.com/customermates/customermates) - Source-available, self-hostable CRM (Sustainable Use License) with an MCP server and REST API for contacts, organizations, deals and tasks. The LinkedIn and email inbox needs a paid cloud plan.
 - [harvey](https://github.com/ethanplusai/harvey) - Autonomous sales agent on Claude Code that finds prospects, writes cold emails and handles replies.
 - [looot-attio](https://github.com/loootai/looot-attio) - Attio App SDK app with three record actions (enrich company, find work email, verify email) through looot, with the price shown before each lookup. Not yet in the Attio App Store.
 - [looot-crm](https://github.com/loootai/looot-crm) - Next.js and Supabase CRM with companies, people, a pipeline board and an Intent tab per account that scores hiring, funding, tech stack, news and site changes. Data through looot (pay per call), with a quote before each run.
