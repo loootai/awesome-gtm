@@ -96,6 +96,7 @@ Rank tracking, audits, keyword research and self-hosted SERP access.
 - [looot-seo-monitor](https://github.com/loootai/looot-seo-monitor) - Checks Google rankings for a keyword list through looot and writes a Markdown report. Python, dry run by default.
 - [open-seo](https://github.com/every-app/open-seo) - Open-source alternative to Semrush and Ahrefs.
 - [openserp](https://github.com/karust/openserp) - Self-hosted SERP API over browser-rendered Google, Bing, Yandex, Baidu and DuckDuckGo.
+- [rankcli](https://github.com/integrallis/rankcli) - CLI, MCP server and GitHub Action for technical SEO and AI-search audits: 280+ checks, AI crawler access and llms.txt; exits non-zero when a deploy regresses (FSL-1.1-MIT).
 - [searchmirror](https://github.com/databluedev/searchmirror) - Self-hosted rank tracker and AI-visibility monitor, bring your own SERP key (AGPL-3.0).
 - [searchstack-aeo](https://github.com/alexpospekhov/searchstack-aeo) - Open-source stack to monitor visibility across Google and AI answer engines.
 
