@@ -72,6 +72,7 @@ Code you can run yourself. Closed SaaS is out of scope here; see Data APIs for h
 - [looot-chrome](https://github.com/loootai/looot-chrome) - Chrome side panel that enriches the company on the current tab, finds and verifies a work email and lists the tech stack through looot. Shows the price before each call, with a cap per call and per session.
 - [looot-csv-enrich](https://github.com/loootai/looot-csv-enrich) - CLI that adds company, work email, email check, phone and title columns to a CSV through looot. Prints a quote first, runs inside a budget, reruns never pay twice.
 - [mailchecker](https://github.com/FGRibreau/mailchecker) - Cross-language detection of disposable and throwaway email domains.
+- [people-api](https://github.com/Sumora/people-api) - API, CLI and MCP server that finds who runs a company from its website, plus company facts, recent events and possible buyers, each with its source page. Self-hosting needs your own model key; a search key is optional. MIT.
 - [Scout](https://github.com/kiryano/Scout) - Scrapes Instagram, Twitch, TikTok and LinkedIn profiles, extracts emails from bios and verifies them over SMTP.
 - [validate-emails](https://github.com/centminmod/validate-emails) - Self-hosted script that cleans invalid addresses from a list, with several commercial verifier backends.
 
