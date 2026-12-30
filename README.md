@@ -118,6 +118,7 @@ Give an MCP client prospecting, SEO or web data.
 
 - [dataseo-mcp](https://github.com/egebese/dataseo-mcp) - SEO research MCP server for backlinks, keywords and traffic.
 - [firecrawl-mcp-server](https://github.com/firecrawl/firecrawl-mcp-server) - Official Firecrawl MCP server for scraping and search.
+- [fluum-mcp](https://github.com/fluum-ai/fluum-mcp) - Setup guide and registry entry for the Fluum remote MCP server, which brings custom B2B buying signals into AI assistants. Needs a paid Fluum account.
 - [leadmagic-mcp](https://github.com/LeadMagic/leadmagic-mcp) - Local TypeScript MCP server for the LeadMagic API: email finder, validation and company enrichment.
 - [linkedapi-mcp](https://github.com/Linked-API/linkedapi-mcp) - MCP server that lets an assistant read data from and act on a LinkedIn account.
 - [linkedin-mcp-server](https://github.com/stickerdaniel/linkedin-mcp-server) - MCP server for LinkedIn profiles, companies and jobs.
