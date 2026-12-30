@@ -124,6 +124,7 @@ Give an MCP client prospecting, SEO or web data.
 - [looot-docker](https://github.com/loootai/looot-docker) - Dockerfiles for the looot CLI and the looot MCP stdio bridge, multi-arch, non-root, pinned by digest.
 - [looot-mcp](https://github.com/loootai/looot-mcp) - Install steps and registry entry for the looot remote MCP server (one token, 2,500+ data endpoints).
 - [open-seo-mcp-skills](https://github.com/Ryze-AI-Adgent/open-seo-mcp-skills) - SEO MCP server plus open SEO and GEO skills for Claude: keyword research, rank tracking and audits.
+- [realdata-techstack](https://github.com/realdatahq/realdata-techstack) - Remote MCP server and Node client that return the technologies a website runs, its email provider, SPF and DMARC; needs a paid Real Data key.
 - [semrush-ai-tool](https://github.com/springvoiceswell/semrush-ai-tool) - MCP server and CLI for Semrush keyword, domain and backlink data. Needs a Semrush account.
 
 ## Agent skills and Claude Code plugins
