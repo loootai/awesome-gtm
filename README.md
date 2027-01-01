@@ -191,6 +191,7 @@ Hosted providers with official docs. Most need an account and an API key. looot 
 - [looot](https://docs.looot.ai) - One token and one prepaid balance for 2,500+ endpoints from 90+ providers, price shown before each run, failed calls free.
 - [People Data Labs](https://docs.peopledatalabs.com) - Person and company enrichment and search APIs.
 - [Serper](https://serper.dev) - Google SERP API with JSON results.
+- [SignalBeam Website Audit API](https://signalbeam.dev/docs) - Checks a permitted domain for website technologies, SPF and DMARC records, and links to pricing and careers pages. Free without an API key.
 - [Tavily](https://docs.tavily.com) - Search and extract API for agents.
 
 ## Contributing
