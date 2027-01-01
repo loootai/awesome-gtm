@@ -116,6 +116,7 @@ Agents that plan searches, read sources and write cited reports. Useful for acco
 
 Give an MCP client prospecting, SEO or web data.
 
+- [apify-mcp-servers](https://github.com/everlasting-data-labs/apify-mcp-servers) - Streamable HTTP MCP servers and MIT Python/Clay/n8n cookbook for live 6-ATS hiring-intent signals (Greenhouse, Ashby, Lever, SmartRecruiters, Workable, Recruitee), domain tech-stack/RDAP, and contact extraction; free sample tier, paid Apify account for scale.
 - [dataseo-mcp](https://github.com/egebese/dataseo-mcp) - SEO research MCP server for backlinks, keywords and traffic.
 - [firecrawl-mcp-server](https://github.com/firecrawl/firecrawl-mcp-server) - Official Firecrawl MCP server for scraping and search.
 - [leadmagic-mcp](https://github.com/LeadMagic/leadmagic-mcp) - Local TypeScript MCP server for the LeadMagic API: email finder, validation and company enrichment.
