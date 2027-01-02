@@ -55,6 +55,7 @@ Sending, replying and tracking, once you have the list.
 - [looot-hubspot](https://github.com/loootai/looot-hubspot) - HubSpot OAuth app with cards on contacts and companies and a workflow action that find a work email, verify it and enrich the company through looot. Needs its small Node backend deployed; not yet in the HubSpot Marketplace.
 - [looot-instantly](https://github.com/loootai/looot-instantly) - TypeScript CLI that finds and verifies work emails through looot and loads only the deliverable leads into an Instantly campaign. Dry run by default; needs a paid Instantly plan for its API.
 - [looot-lead-gen-agent](https://github.com/loootai/looot-lead-gen-agent) - Template agent that takes company domains, finds people by title, verifies emails and writes a CSV. Dry run by default.
+- [obop](https://github.com/SpaceCorps/obop) - Self-hosted CRM for tracking lead stages and deal values, with an MCP server for scoped agent access. AGPL-3.0-only.
 - [twenty](https://github.com/twentyhq/twenty) - Open-source CRM positioned as an alternative to Salesforce.
 - [twenty-app-looot](https://github.com/loootai/twenty-app-looot) - Twenty CRM app that finds a person's work email and fills a company's industry and size through looot, as record buttons and workflow actions. Not yet on npm.
 - [warmbly](https://github.com/warmbly/warmbly) - Open-source B2B cold outreach and email warmup service.
